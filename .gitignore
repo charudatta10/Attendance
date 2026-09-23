@@ -10,8 +10,5 @@ dist/
 venv/
 env/
 
-# Application data
-attendance.db
-
 # Docs site output (MkDocs)
 site/
