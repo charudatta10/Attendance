@@ -12,3 +12,12 @@ env/
 
 # Docs site output (MkDocs)
 site/
+
+# Project hygiene
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.log
+.*.swp
